@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-016  
 **Version:** 0.1 - Draft  
 **Status:** Draft  
-**License:** CC BY 4.0  
+**License:** Apache License 2.0  
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)  
 **Repository:** https://github.com/proofprotocol/agentwin-spec  
 **Published:** 2026-07-16  
@@ -70,4 +70,4 @@ Craig Ellrod, Founder & CEO
 
 ---
 
-*© 2026 Nebulonium, Inc. Licensed under CC BY 4.0. AgenTwin, ProofTwin, ProofStamp, ProofRegister, HACKERverse, and Proof Economy are trademarks of Nebulonium, Inc.*
+*© 2026 Nebulonium, Inc. Licensed under Apache License 2.0. AgenTwin, ProofTwin, ProofStamp, ProofRegister, HACKERverse, and Proof Economy are trademarks of Nebulonium, Inc.*
