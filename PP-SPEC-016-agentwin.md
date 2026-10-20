@@ -353,7 +353,7 @@ agentwin/
 
 ## 14. Prior Art and Timestamps
 
-This specification was authored by Craig Thomas Ellrod. and anchored to the NIST Randomness Beacon and Zenodo DOI registry on or before 2026-07-25.
+This specification was authored by Craig Thomas Ellrod and anchored to the NIST Randomness Beacon and Zenodo DOI registry on or before 2026-07-25.
 
 ---
 
@@ -380,4 +380,4 @@ This specification was authored by Craig Thomas Ellrod. and anchored to the NIST
 
 ---
 
-*© 2026 Craig Thomas Ellrod. Licensed under Apache License 2.0. AgenTwin, ProofTwin, ProofStamp, ProofRegister, Craig Ellrod, and Proof Economy are trademarks of Craig Thomas Ellrod.*
+*© 2026 Craig Thomas Ellrod. Licensed under Apache License 2.0. AgenTwin, ProofTwin, ProofStamp, ProofRegister and Proof Economy are trademarks of Craig Thomas Ellrod.*
