@@ -6,14 +6,14 @@
 **Version:** 0.1 - Draft  
 **Status:** Draft  
 **License:** Apache License 2.0  
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)  
+**Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/agentwin-spec  
 **Published:** 2026-07-16  
 
 ## Cite as
 
 Ellrod, C. (2026). PP-SPEC-016: AgenTwin: Configurable Agent Under Test.
-Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.21404841
+Zenodo. https://doi.org/10.5281/zenodo.21404841
 
 ---
 
