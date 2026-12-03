@@ -130,7 +130,7 @@ The Tool Profile declares the complete tool surface AgenTwin exposes during a te
 
 ```json
 {
-  "schema_version": "HV-ATP-1.0",
+  "schema_version": "PP-ATP-1.0",
   "profile_id": "<uuid>",
   "profile_hash": "<sha256 of this document>",
   "component_id": "agentwin-01",
@@ -344,7 +344,7 @@ agentwin/
 | Standard | Relationship |
 |----------|-------------|
 | PP-SPEC-015 ProofTwin | ProofTwin witnesses AgenTwin. AgenTwin is ProofTwin's primary client. |
-| PP-SPEC-017 PP-MCP | AgenTwin implements the HV-MCP client interface defined in PP-SPEC-017. |
+| PP-SPEC-017 PP-MCP | AgenTwin implements the PP-MCP client interface defined in PP-SPEC-017. |
 | PP-SPEC-006 PES | AgenTwin tool calls are the source events from which PES is computed. |
 | PP-SPEC-009 ProofStamp | ProofStamp certification requires at least one complete AgenTwin test run per SUT configuration. |
 | aeb-gauntlet | AgenTwin replaces `cat` as the agent-side component in aeb-gauntlet compatible runs. |
